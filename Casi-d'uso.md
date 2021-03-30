@@ -1,4 +1,3 @@
-**Casi d’uso:**
 UC1: registrazione utente
 L’utente si registra al servizio attraverso un form e in seguito potrà procedere con l’utilizzo della piattaforma. I dati necessari per la registrazione sono indirizzo e-mail e password
 
@@ -10,6 +9,6 @@ UC3: Processo di ritiro
 * Portata: Punto di ritiro
 * Attore principale: Cliente
 * Parti interessate: 
-> Cliente: vuole ritirare il suo prodotto dal punto di ritiro scelto, il prima possibile, inserendo un codice
-> Corriere: desidera essere notificato del ritiro avvenuto o non avvenuto. 
-> Hub: desidera sapere lo stato degli slot (vuoti/pieno).
+Cliente: vuole ritirare il suo prodotto dal punto di ritiro scelto, il prima possibile, inserendo un codice
+Corriere: desidera essere notificato del ritiro avvenuto o non avvenuto. 
+Hub: desidera sapere lo stato degli slot (vuoti/pieno).
