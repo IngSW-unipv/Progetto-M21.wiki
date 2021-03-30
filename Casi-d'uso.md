@@ -10,8 +10,14 @@ Se l’utente non è registrato potrà comunque visualizzare l’ordine, inseren
 * Attore principale: Cliente
 * Parti interessate: 
 
-Cliente: vuole ritirare il suo prodotto dal punto di ritiro scelto, il prima possibile, inserendo un codice.
+Cliente: vuole ritirare il suo prodotto dal punto di ritiro scelto, il prima possibile, inserendo un codice di ritiro.
 
 Corriere: desidera essere notificato del ritiro avvenuto o non avvenuto.
 
 Hub: desidera sapere lo stato degli slot (vuoti/pieno).
+
+Precondizione: 
+* Il cliente riceve dall’azienda in cui effettua l’acquisto il codice di spedizione. 
+
+* Una volta che il corriere inserisce il prodotto all’interno dello slot il cliente riceve il codice di ritiro
+
