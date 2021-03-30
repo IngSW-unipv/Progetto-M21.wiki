@@ -43,7 +43,7 @@ Estensioni:
 L’utente si registra al servizio attraverso un form e in seguito potrà procedere con l’utilizzo della piattaforma. I dati necessari per la registrazione sono indirizzo e-mail e password
 
 # UC2: accesso ai dettagli di consegna
-L’utente accede all’area riservata inserendo e-mail e password. Dall’area riservata l’utente accede ai dettagli di consegna e allo storico.
+L’utente accede all’area riservata inserendo e-mail e password. Dall’area riservata l’utente visualizza i dettagli di consegna e lo storico.
 
 
 
