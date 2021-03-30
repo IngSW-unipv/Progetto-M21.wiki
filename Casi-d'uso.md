@@ -11,5 +11,7 @@ Se l’utente non è registrato potrà comunque visualizzare l’ordine, inseren
 * Parti interessate: 
 
 Cliente: vuole ritirare il suo prodotto dal punto di ritiro scelto, il prima possibile, inserendo un codice.
+
 Corriere: desidera essere notificato del ritiro avvenuto o non avvenuto.
+
 Hub: desidera sapere lo stato degli slot (vuoti/pieno).
