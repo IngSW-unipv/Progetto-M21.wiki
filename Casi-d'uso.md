@@ -45,5 +45,11 @@ L’utente si registra al servizio attraverso un form e in seguito potrà proced
 # UC2: accesso ai dettagli di consegna
 L’utente accede all’area riservata inserendo e-mail e password. Dall’area riservata l’utente visualizza i dettagli di consegna e lo storico.
 
+# UC3: consegna corriere 
+Il corriere riceve dall’hub i pacchi da consegnare e il corrispondente numero di slot. Si reca al punto di ritiro e deposita i pacchi nei corrispondenti slot. A seguito del ritiro da parte del cliente il corriere viene notificato di avvenuto ritiro.
+
+# UC4: ritiro corriere
+Nel caso di mancato ritiro da parte del cliente, il corriere riceve una notifica e si reca al punto di ritiro per ritirare i pacchi non consegnati e riportarli all'hub
+
 
 
