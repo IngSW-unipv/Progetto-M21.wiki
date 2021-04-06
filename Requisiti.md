@@ -1,10 +1,10 @@
 # 1. Requisiti funzionali:
 Il sistema deve permettere:
 * L'autenticazione dei clienti (registrazione e login);
-* Assegnazione delle consegne al relativo slot, in base a criteri dimensionali;
-* Generazione e invio dei codici di ritiro al cliente;
-* Invio notifica corriere, per avvenuto o mancato ritiro;
-* Invio notifica cliente, per avvenuta consegna;
+* L'assegnazione delle consegne al relativo slot, in base a criteri dimensionali;
+* La Generazione e invio dei codici di ritiro al cliente;
+* L'invio delle notifiche al corriere, per avvenuto o mancato ritiro;
+* L'invio delle notifiche al cliente, per avvenuta consegna;
 * Al corriere di consegnare e ritirare pacchi dopo identificazione;
 * Al cliente di ritirare le proprie consegne tramite un codice di ritiro;
 * All'amministratore di accedere al locker, ai relativi slot, gestire gli utenti, i corrieri, visualizzare lo storico di tutte le consegne;
