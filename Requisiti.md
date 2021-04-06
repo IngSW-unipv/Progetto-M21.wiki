@@ -22,6 +22,7 @@ Il sistema deve permettere:
 
 2.3 Requisiti esterni:
 * Le informazioni visibili per l'utente dopo aver inserito il codice di tracciamento non devono essere informazioni personali.
+* Interoperabilità con altri sistemi: il programma riceve dettagli degli ordini da aziende affiliate.
 
 
 # 3. Requisiti di dominio:
