@@ -2,3 +2,4 @@
 * Ritiro: cliente preleva il pacco dallo slot
 * Slot: armadietto di un locker
 * Locker: punto di ritiro composto da tanti slot di dimensione variabile
+* Codice di tracciamento: codice identifica lo stato della consegna.
