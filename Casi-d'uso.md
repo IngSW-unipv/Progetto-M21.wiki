@@ -39,6 +39,8 @@ Estensioni:
 
 1. Il cliente non ritira il prodotto entro x giorni.
 
+Varianti tecnologiche dei dati: Le notifiche verranno inviate via email.
+
 Frequenza di ripetizione: Ogni volta che il cliente deve ritirare un consegna. 
 
 # UC1: registrazione utente
