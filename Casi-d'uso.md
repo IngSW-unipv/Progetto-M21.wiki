@@ -39,6 +39,8 @@ Estensioni:
 
 1. Il cliente non ritira il prodotto entro x giorni.
 
+Frequenza di ripetizione: Ogni volta che il cliente deve ritirare un consegna. 
+
 # UC1: registrazione utente
 L’utente si registra al servizio attraverso un form e in seguito potrà procedere con l’utilizzo della piattaforma. I dati necessari per la registrazione sono indirizzo e-mail e password
 
