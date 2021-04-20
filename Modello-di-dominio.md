@@ -1,1 +1,1 @@
-![]([[/images/Progetto-M21/images/ModelloDiDominio.png|ALT TEXT]])
+![](https://github.com/IngSW-unipv/Progetto-M21/blob/main/images/ModelloDiDominio.png)
