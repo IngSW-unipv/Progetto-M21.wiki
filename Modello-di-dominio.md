@@ -1,0 +1,1 @@
+![](Progetto-M21/images/ModelloDiDominio.png)
