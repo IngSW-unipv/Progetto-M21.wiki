@@ -27,5 +27,5 @@ Le pagine HTML sono **pagine dinamiche** che utilizzano il template engine **Thy
 Queste pagine inoltre presentano dei form o pulsanti che effettuano richieste di tipo POST che verranno a loro volta gestite dalle classi Controller.
 Inoltre per la parte di Front-End è stato utilizzato **Bootstrap** per accedere ad asset e funzionalità moderne.
 
-All'interno del progetto è stata inoltre inserita una classe **ScheduledTask**, che tramite dei tag permette di eseguire dei metodi ad intervalli di tempo definti da noi per eseguire operazioni, quali l'assegnamento dei prodotti presenti nell'HUB ad un courier secondo la disponibilità.
+All'interno del progetto è stata inoltre inserita una classe **ScheduledTask**, che tramite dei tag permette di eseguire dei metodi ad intervalli di tempo definti, per esempio il metodo che gestisce l'assegnamento degli ordini presenti nell'HUB ad un courier secondo la disponibilità.
 E' stata inoltre inserita una classe WebSecurityConfig.java che estende l'interfaccia WebSecurityConfigurerAdapter (componente di **Spring Security**) che permette di gestire delle permission sulle pagine e quindi avere una login page con accessi differenti in base ai ruoli. Inoltre permette di mantenere l'accesso tramite token di sessione in modo automatico.
