@@ -13,6 +13,7 @@ Il progetto presenta un **modello** che viene mappato all'interno del database, 
 
 L'interfacciamento con ogni tabella del **database **avviene tramite delle interfacce [NomeClasse]repo.java che estende l'interfaccia **JpaRepository **per poter accedere alle funzionalità delle **Query JPA **(è stato creato un metodo per ogni Query utilizzata)
 In molti casi saranno presenti solo la firma del metodo e in base al base al nome, il framework interpreterà il metodo come una query e restituirà un singolo oggetto oppure una collection.
+Il DBMS del database è **MySql**. Attualmente è configurato per un'istanza locale, ma è possibile modificare il database inserendo i relativi dati di accesso nel file di configurazione application.properties. Il driver utilizzato è **JDBC**.
 
 Le classi [NomeClasse]Service.java sono le classi che gestiscono le interfacce "Repo": queste classi sono quelle che richiamano i metodi che eseguono le Query e che **aggiornano il database**.
 All'interno di queste classi sono presenti inoltre metodi per la logica che si applica alle classi modello a cui corrispondono.
@@ -25,3 +26,6 @@ Quando viene richiamata la relativa pagina, viene eseguito il metodo associato a
 Le pagine HTML sono **pagine dinamiche **che utilizzano il template engine **Thymeleaf** per creare pagine dinamiche.
 Queste pagine inoltre presentano dei form o pulsanti che effettuano richieste di tipo POST che verranno a loro volta gestite dalle classi Controller.
 Inoltre per la parte di Front-End è stato utilizzato Bootstrap per accedere ad asset e funzionalità moderne.
+
+All'interno del progetto è stata inoltre inserita una classe **ScheduledTask**, che tramite dei tag permette di eseguire dei metodi ogni intervallo di tempo per eseguire delle operazioni quali l'assegnamento dei prodotti presenti nell'HUB ad un courier, secondo la disponibilità.
+E' stata inserita inoltre una classe WebSecurityConfig.java che estende l'interfaccia WebSecurityConfigurerAdapter (componente di **Spring Security**) e che permette di gestire delle permission sulle pagine e quindi avere una login page con accessi differenti in base ai ruoli. Inoltre permette di mantenere l'accesso tramite token di sessione in modo automatico.
