@@ -2,3 +2,19 @@
 
 
 ![](https://github.com/IngSW-unipv/Progetto-M21/blob/main/images/DiagrammaClassi.jpg)
+
+
+### Documentazione di Progetto
+
+Il progetto è un'applicazione web basata sul framework Spring Boot.
+Per gestire la parte di persistenza dei dati abbiamo utilizzato il framework JPA, mentre abbiamo utilizzato il framework ORM Hibernates per automatizzare la corrispondenza tra classi e tabelle.
+
+Il progetto presenta un modello che viene mappato all'interno del database, inserendo relazioni tra le tabelle secondo lo schema riportato nella sezione Model dell'UML.
+
+L'interfacciamento con ogni tabella del database avviene tramite delle interfacce [NomeClasse]repo.java che estende l'interfaccia JpaRepository per poter accedere alle funzionalità delle Query JPA (è stato creato un metodo per ogni Query utilizzata)
+In molti casi saranno presenti solo la firma del metodo e in base al base al nome, il framework interpreterà il metodo come una query e restituirà un singolo oggetto oppure una collection.
+
+Le classi [NomeClasse]Service.java sono le classi che gestiscono le interfacce "Repo": queste classi sono quelle che richiamano i metodi che eseguono le Query e che aggiornano il database.
+All'interno di queste classi sono presenti inoltre metodi per la logica che si applica alle classi modello a cui corrispondono.
+Per poter accedere alle classi repo, viene utilizzato il tag @Autowired che risolve ed effettua un injection di beans.
+
