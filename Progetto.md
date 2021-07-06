@@ -13,7 +13,7 @@ Il progetto presenta un **modello** che viene mappato all'interno del database, 
 
 L'interfacciamento con ogni tabella del **database** avviene tramite delle interfacce [NomeClasse]repo.java che estende l'interfaccia **JpaRepository** per poter accedere alle funzionalità delle **Query JPA** (è stato creato un metodo per ogni Query utilizzata)
 In molti casi saranno presenti solo la firma del metodo e in base al base al nome, il framework interpreterà il metodo come una query e restituirà un singolo oggetto oppure una collection.
-Il DBMS del database è **MySql**. Attualmente è configurato per un'istanza locale, ma è possibile modificare il database inserendo i relativi dati di accesso nel file di configurazione application.properties. Il driver utilizzato è **JDBC**.
+Il DBMS è **MySql**. Attualmente è configurato per un'istanza locale, ma è possibile modificare il database inserendo i relativi dati di accesso nel file di configurazione application.properties. Il driver utilizzato è **JDBC**.
 
 Le classi [NomeClasse]Service.java sono le classi che gestiscono le interfacce "Repo": queste classi sono quelle che richiamano i metodi che eseguono le Query e che **aggiornano il database**.
 All'interno di queste classi sono presenti inoltre metodi per la logica che si applica alle classi modello a cui corrispondono.
@@ -21,7 +21,7 @@ Per poter accedere alle classi repo, viene utilizzato il tag @Autowired che riso
 
 Le classi **"Service"** a loro volta vengono richiamate dalle classi [NomeClasse]Controller.java che permettono l'interfacciamento con il Model.
 All'interno di queste classi vengono gestite le **richieste HTTP** alle pagine, sempre tramite annotazioni Spring Boot (@GetMapping([indirizzo pagina])).
-Quando viene richiamata la relativa pagina, viene eseguito il metodo associato alla richieste GET e POST, che effettuerà le operazioni quali la visualizzazione della pagina HTML e il passaggio degli attributi.
+Quando viene richiamata la relativa pagina, viene eseguito il metodo associato alla richieste GET e POST, che effettuerà le operazioni quali la visualizzazione della pagina HTML, il passaggio degli attributi o l'inserimento di dati sul DB.
 
 Le pagine HTML sono **pagine dinamiche **che utilizzano il template engine **Thymeleaf** per creare pagine dinamiche.
 Queste pagine inoltre presentano dei form o pulsanti che effettuano richieste di tipo POST che verranno a loro volta gestite dalle classi Controller.
