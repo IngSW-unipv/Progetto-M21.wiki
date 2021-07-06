@@ -6,15 +6,22 @@
 
 ### Documentazione di Progetto
 
-Il progetto è un'applicazione web basata sul framework Spring Boot.
+Il progetto è un'**applicazione web basata** sul framework **Spring Boot**.
 Per gestire la parte di persistenza dei dati abbiamo utilizzato il framework JPA, mentre abbiamo utilizzato il framework ORM Hibernates per automatizzare la corrispondenza tra classi e tabelle.
 
-Il progetto presenta un modello che viene mappato all'interno del database, inserendo relazioni tra le tabelle secondo lo schema riportato nella sezione Model dell'UML.
+Il progetto presenta un **modello** che viene mappato all'interno del database, inserendo relazioni tra le tabelle secondo lo schema riportato nella sezione Model dell'UML.
 
-L'interfacciamento con ogni tabella del database avviene tramite delle interfacce [NomeClasse]repo.java che estende l'interfaccia JpaRepository per poter accedere alle funzionalità delle Query JPA (è stato creato un metodo per ogni Query utilizzata)
+L'interfacciamento con ogni tabella del **database **avviene tramite delle interfacce [NomeClasse]repo.java che estende l'interfaccia **JpaRepository **per poter accedere alle funzionalità delle **Query JPA **(è stato creato un metodo per ogni Query utilizzata)
 In molti casi saranno presenti solo la firma del metodo e in base al base al nome, il framework interpreterà il metodo come una query e restituirà un singolo oggetto oppure una collection.
 
-Le classi [NomeClasse]Service.java sono le classi che gestiscono le interfacce "Repo": queste classi sono quelle che richiamano i metodi che eseguono le Query e che aggiornano il database.
+Le classi [NomeClasse]Service.java sono le classi che gestiscono le interfacce "Repo": queste classi sono quelle che richiamano i metodi che eseguono le Query e che **aggiornano il database**.
 All'interno di queste classi sono presenti inoltre metodi per la logica che si applica alle classi modello a cui corrispondono.
 Per poter accedere alle classi repo, viene utilizzato il tag @Autowired che risolve ed effettua un injection di beans.
 
+Le classi **"Service"** a loro volta vengono richiamate dalle classi [NomeClasse]Controller.java che permettono l'interfacciamento con il Model.
+All'interno di queste classi vengono gestite le **richieste HTTP** alle pagine, sempre tramite annotazioni Spring Boot (@GetMapping([indirizzo pagina])).
+Quando viene richiamata la relativa pagina, viene eseguito il metodo associato alla richieste GET e POST, che effettuerà le operazioni quali la visualizzazione della pagina HTML e il passaggio degli attributi.
+
+Le pagine HTML sono **pagine dinamiche **che utilizzano il template engine **Thymeleaf** per creare pagine dinamiche.
+Queste pagine inoltre presentano dei form o pulsanti che effettuano richieste di tipo POST che verranno a loro volta gestite dalle classi Controller.
+Inoltre per la parte di Front-End è stato utilizzato Bootstrap per accedere ad asset e funzionalità moderne.
