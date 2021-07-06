@@ -23,9 +23,9 @@ Le classi **"Service"** a loro volta vengono richiamate dalle classi [NomeClasse
 All'interno di queste classi vengono gestite le **richieste HTTP** alle pagine, sempre tramite annotazioni Spring Boot (@GetMapping([indirizzo pagina])).
 Quando viene richiamata la relativa pagina, viene eseguito il metodo associato alla richieste GET e POST, che effettuerà le operazioni quali la visualizzazione della pagina HTML, il passaggio degli attributi o l'inserimento di dati sul DB.
 
-Le pagine HTML sono **pagine dinamiche **che utilizzano il template engine **Thymeleaf** per creare pagine dinamiche.
+Le pagine HTML sono **pagine dinamiche** che utilizzano il template engine **Thymeleaf** per creare pagine dinamiche.
 Queste pagine inoltre presentano dei form o pulsanti che effettuano richieste di tipo POST che verranno a loro volta gestite dalle classi Controller.
-Inoltre per la parte di Front-End è stato utilizzato Bootstrap per accedere ad asset e funzionalità moderne.
+Inoltre per la parte di Front-End è stato utilizzato **Bootstrap** per accedere ad asset e funzionalità moderne.
 
-All'interno del progetto è stata inoltre inserita una classe **ScheduledTask**, che tramite dei tag permette di eseguire dei metodi ogni intervallo di tempo per eseguire delle operazioni quali l'assegnamento dei prodotti presenti nell'HUB ad un courier, secondo la disponibilità.
-E' stata inserita inoltre una classe WebSecurityConfig.java che estende l'interfaccia WebSecurityConfigurerAdapter (componente di **Spring Security**) e che permette di gestire delle permission sulle pagine e quindi avere una login page con accessi differenti in base ai ruoli. Inoltre permette di mantenere l'accesso tramite token di sessione in modo automatico.
+All'interno del progetto è stata inoltre inserita una classe **ScheduledTask**, che tramite dei tag permette di eseguire dei metodi ad intervalli di tempo definti da noi per eseguire operazioni, quali l'assegnamento dei prodotti presenti nell'HUB ad un courier secondo la disponibilità.
+E' stata inoltre inserita una classe WebSecurityConfig.java che estende l'interfaccia WebSecurityConfigurerAdapter (componente di **Spring Security**) che permette di gestire delle permission sulle pagine e quindi avere una login page con accessi differenti in base ai ruoli. Inoltre permette di mantenere l'accesso tramite token di sessione in modo automatico.
