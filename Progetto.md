@@ -11,7 +11,7 @@ Per gestire la parte di persistenza dei dati abbiamo utilizzato il framework JPA
 
 Il progetto presenta un **modello** che viene mappato all'interno del database, inserendo relazioni tra le tabelle secondo lo schema riportato nella sezione Model dell'UML.
 
-L'interfacciamento con ogni tabella del **database **avviene tramite delle interfacce [NomeClasse]repo.java che estende l'interfaccia **JpaRepository **per poter accedere alle funzionalità delle **Query JPA **(è stato creato un metodo per ogni Query utilizzata)
+L'interfacciamento con ogni tabella del **database** avviene tramite delle interfacce [NomeClasse]repo.java che estende l'interfaccia **JpaRepository** per poter accedere alle funzionalità delle **Query JPA** (è stato creato un metodo per ogni Query utilizzata)
 In molti casi saranno presenti solo la firma del metodo e in base al base al nome, il framework interpreterà il metodo come una query e restituirà un singolo oggetto oppure una collection.
 Il DBMS del database è **MySql**. Attualmente è configurato per un'istanza locale, ma è possibile modificare il database inserendo i relativi dati di accesso nel file di configurazione application.properties. Il driver utilizzato è **JDBC**.
 
