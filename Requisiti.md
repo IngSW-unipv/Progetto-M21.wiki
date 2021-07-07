@@ -17,7 +17,7 @@ Il sistema deve permettere:
 * Accesso tramite browser
 
 2.2 Requisiti organizzativi:
-* Linguaggi: Java 11, HTML, CSS
+* Linguaggi: Java 11, HTML, CSS, Javascript
 * Tools: maven, Json Reader, Hibernate
 * Framework: Spring Boot, Spring Security, JUnit 5, Mockito, JPA
 * Librerie: JDBC, Bootstrap, thymeleaf
