@@ -7,7 +7,7 @@
 
 Il progetto è un'**applicazione web ** basata sul framework **Spring Boot**.
 
-Per gestire la parte di persistenza dei dati abbiamo utilizzato il framework **JPA**, mentre abbiamo utilizzato il framework ORM **Hibernates** per automatizzare la corrispondenza tra classi e tabelle.
+Per gestire la parte di persistenza dei dati abbiamo utilizzato il framework **JPA**, mentre abbiamo utilizzato il framework ORM **Hibernate** per automatizzare la corrispondenza tra classi e tabelle.
 
 Il progetto presenta un **modello** che viene mappato all'interno del database, inserendo relazioni tra le tabelle secondo lo schema riportato nella sezione Model dell'UML.
 
