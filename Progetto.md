@@ -3,6 +3,8 @@
 
 ![](https://github.com/IngSW-unipv/Progetto-M21/blob/main/images/DiagrammaClassi.jpg)
 
+### Entity–Relationship Model 
+![](https://github.com/IngSW-unipv/Progetto-M21/blob/main/images/ER-model.png)
 
 ### Documentazione di Progetto
 
